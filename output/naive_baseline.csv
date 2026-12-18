@@ -1,0 +1,2 @@
+﻿모델,H3_RMSE,H3_MAE,H3_DA,RMSE,MAE,DA(%)
+Naive(Persistence),0.8756,0.7408,0.0,0.6356,0.494,0.0
